@@ -1,6 +1,6 @@
 <!-- Header banner: colours match meghgajjar.vercel.app -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2DE2E6,100:FF3EA5&height=190&section=header&text=Megh%20Gajjar&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20Backend%20%26%20Full-stack&descAlignY=58&descSize=18&animation=fadeIn" alt="Megh Gajjar, Software Engineer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2DE2E6,100:FF3EA5&height=190&section=header&text=Megh%20Gajjar&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer&descAlignY=58&descSize=18&animation=fadeIn" alt="Megh Gajjar, Software Engineer" />
 </p>
 
 <p align="center">
